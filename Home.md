@@ -57,3 +57,13 @@
 |07| Machine should be durable for 8 to 10 uses.| 
 |08| It must be made up of non-toxic material.| 
 |09|Cost of the machine should be within Rs-5000.|  
+
+1.5 Establish Functions 
+
+|Sl.No |Functions|
+|------|---------| 
+|01 |Sow the seed.| 
+|02 |Sowing is done at good depth and firmly to ensure growth.| 
+|03 |Indicate that process has been completed to the user.| 
+|04 |Detect the level of soil in the ground.| 
+ 
