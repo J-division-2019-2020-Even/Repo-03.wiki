@@ -66,4 +66,4 @@
 |02 |Sowing is done at good depth and firmly to ensure growth.| 
 |03 |Indicate that process has been completed to the user.| 
 |04 |Detect the level of soil in the ground.| 
- 
+|05|despensing the compost in the soil.| 
