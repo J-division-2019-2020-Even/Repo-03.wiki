@@ -5,11 +5,17 @@
 𝑇𝐿 =𝐹𝐷 /2𝜂
  𝐹 = 𝐹𝐴 +𝑚𝑔(𝑠𝑖𝑛𝜃 +𝜇𝑐𝑜𝑠𝜃)
 FA = External applied force 
+
 m = Total mass of the load in Kg 
+
 D = Diameter of the pulley or pinion in m 
+
 g = Acceleration due to gravity 
+
 θ = Angle of inclination if any in rad 
+
 TL= Load torque 
+
 η = Drive efficiency (Assume it as 0.9)
 
 TL= ( 0.4 x 1 x 2.5 )/ 2 x 0.9
