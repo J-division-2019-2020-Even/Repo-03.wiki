@@ -23,3 +23,13 @@ TL= ( 0.4 x 1 x 2.5 )/ 2 x 0.9
 
 From the table DC Geared Motor Specifications
 We get the appropriate rate of DC motor ie 150 rpm motor.  
+
+## Battery Sizing
+
+• The relationship between Power, Speed and Torque
+
+𝑃 = 2𝜋𝑁𝑇/60
+
+  = 2 x 2𝜋 x 200 x 0.5 / 60 = 20.9 V + 2.8 ~ 24 V
+
+Therefore the battery required is 24 V.
