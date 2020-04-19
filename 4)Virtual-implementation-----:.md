@@ -44,3 +44,10 @@
 
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-03/blob/master/flowchart.jpg)
+
+# d. BOM(Bill of material) of the system.
+
+# _**Bill of Materials**_
+
+
+![](https://github.com/J-division-2019-2020-Even/Repo-03/blob/master/Screenshot%20(71).png)
